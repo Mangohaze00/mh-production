@@ -1,22 +1,13 @@
-# MH Production Website
 
-Sito ufficiale MH Production realizzato in **React + TailwindCSS + Vite**.
+# MH Production - Ready for Vercel
 
-## Istruzioni per l'uso
+Progetto React + Vite + Tailwind pronto per il deploy su Vercel.
 
-1. Installa le dipendenze:
-   ```bash
+## Quick start
+
+1. Estrarre lo ZIP e posizionarsi nella cartella del progetto
+2. Eseguire:
    npm install
-   ```
-
-2. Avvia il server locale:
-   ```bash
    npm run dev
-   ```
 
-3. Per la build di produzione:
-   ```bash
-   npm run build
-   ```
-
-Puoi pubblicarlo facilmente su **Vercel**, **Netlify** o **GitHub Pages**.
+Per il deploy su Vercel, caricare il repo su GitHub e importarlo in Vercel. Framework: Vite, Build: npm run build, Output: dist
